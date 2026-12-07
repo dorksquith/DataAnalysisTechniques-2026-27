@@ -11,6 +11,11 @@ numbering: false
 
 ---
 
+:::{important} Frozen 2026/27 version
+These are the notes exactly as taught in autumn 2026, kept unchanged for students on the 2026/27 module, including anyone resitting in August 2027. Chapter and section numbers here match your assessments.
+
+The current notes are at [dorksquith.github.io/DataAnalysisTechniques](https://dorksquith.github.io/DataAnalysisTechniques/).
+:::
 
 (chapter:intro)=
 # Data Analysis Techniques 890F3 
